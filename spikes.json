@@ -1,362 +1,352 @@
 [
   {
-    "tier": "Emerging spike",
-    "track": "Babydoll",
-    "artist": "Jamie Miller",
-    "chart": "US Top 200",
-    "old_position": 19,
-    "new_position": 9,
-    "jump": 10,
-    "date": "2026-11-29"
-  },
-  {
-    "tier": "Emerging spike",
-    "track": "begged",
-    "artist": "Olivia Rodrigo",
-    "chart": "US Top 200",
-    "old_position": 45,
-    "new_position": 27,
-    "jump": 18,
-    "date": "2026-11-29"
-  },
-  {
-    "tier": "New entry",
-    "track": "Mr. Know It All (Live)",
-    "artist": "Teddy Swims & Freak Freely",
-    "chart": "US Top 200",
-    "old_position": null,
-    "new_position": 35,
-    "jump": null,
-    "date": "2026-11-29"
-  },
-  {
-    "tier": "Emerging spike",
-    "track": "The Reason",
-    "artist": "Hoobastank",
-    "chart": "US Top 200",
-    "old_position": 53,
-    "new_position": 40,
-    "jump": 13,
-    "date": "2026-11-29"
-  },
-  {
-    "tier": "Major breakout",
-    "track": "Blood In Your Eyes (from GTAVI: The Album)",
-    "artist": "Tove Lo",
-    "chart": "US Top 200",
-    "old_position": 124,
-    "new_position": 48,
-    "jump": 76,
-    "date": "2026-11-29"
-  },
-  {
     "tier": "Strong spike",
     "track": "Не виновен",
     "artist": "Icegergert & A-THIS 52",
     "chart": "US Top 200",
-    "old_position": 79,
-    "new_position": 56,
+    "old_position": 56,
+    "new_position": 33,
     "jump": 23,
-    "date": "2026-11-29"
-  },
-  {
-    "tier": "New entry",
-    "track": "Run-Around",
-    "artist": "Blues Traveler",
-    "chart": "US Top 200",
-    "old_position": null,
-    "new_position": 62,
-    "jump": null,
-    "date": "2026-11-29"
-  },
-  {
-    "tier": "New entry",
-    "track": "COUNT UP (from GTAVI: The Album)",
-    "artist": "Gunna",
-    "chart": "US Top 200",
-    "old_position": null,
-    "new_position": 74,
-    "jump": null,
-    "date": "2026-11-29"
-  },
-  {
-    "tier": "Strong spike",
-    "track": "You Get What You Give",
-    "artist": "New Radicals",
-    "chart": "US Top 200",
-    "old_position": 112,
-    "new_position": 88,
-    "jump": 24,
-    "date": "2026-11-29"
-  },
-  {
-    "tier": "Emerging spike",
-    "track": "oh yeah?",
-    "artist": "Steve Lacy",
-    "chart": "US Top 200",
-    "old_position": 104,
-    "new_position": 94,
-    "jump": 10,
-    "date": "2026-11-29"
+    "date": "2026-12-01"
   },
   {
     "tier": "Major breakout",
-    "track": "Merry Christmas",
-    "artist": "Ed Sheeran & Elton John",
-    "chart": "US Top 200",
-    "old_position": 141,
-    "new_position": 95,
-    "jump": 46,
-    "date": "2026-11-29"
-  },
-  {
-    "tier": "New entry",
     "track": "Mine, Lord Willing",
     "artist": "Pynk Beard",
     "chart": "US Top 200",
+    "old_position": 96,
+    "new_position": 40,
+    "jump": 56,
+    "date": "2026-12-01"
+  },
+  {
+    "tier": "Emerging spike",
+    "track": "Run-Around",
+    "artist": "Blues Traveler",
+    "chart": "US Top 200",
+    "old_position": 62,
+    "new_position": 51,
+    "jump": 11,
+    "date": "2026-12-01"
+  },
+  {
+    "tier": "Strong spike",
+    "track": "IMPULSIVE",
+    "artist": "Thekidszn",
+    "chart": "US Top 200",
+    "old_position": 92,
+    "new_position": 64,
+    "jump": 28,
+    "date": "2026-12-01"
+  },
+  {
+    "tier": "Emerging spike",
+    "track": "Snowman",
+    "artist": "Sia",
+    "chart": "US Top 200",
+    "old_position": 80,
+    "new_position": 67,
+    "jump": 13,
+    "date": "2026-12-01"
+  },
+  {
+    "tier": "Strong spike",
+    "track": "Merry Christmas",
+    "artist": "Ed Sheeran & Elton John",
+    "chart": "US Top 200",
+    "old_position": 95,
+    "new_position": 69,
+    "jump": 26,
+    "date": "2026-12-01"
+  },
+  {
+    "tier": "Emerging spike",
+    "track": "You Get What You Give",
+    "artist": "New Radicals",
+    "chart": "US Top 200",
+    "old_position": 88,
+    "new_position": 70,
+    "jump": 18,
+    "date": "2026-12-01"
+  },
+  {
+    "tier": "Major breakout",
+    "track": "Christmas Wrapping (Single Edit)",
+    "artist": "The Waitresses",
+    "chart": "US Top 200",
+    "old_position": 130,
+    "new_position": 86,
+    "jump": 44,
+    "date": "2026-12-01"
+  },
+  {
+    "tier": "New entry",
+    "track": "Heaven",
+    "artist": "Syd Taylor",
+    "chart": "US Top 200",
     "old_position": null,
-    "new_position": 96,
+    "new_position": 87,
     "jump": null,
-    "date": "2026-11-29"
+    "date": "2026-12-01"
   },
   {
     "tier": "Emerging spike",
     "track": "Christmas Canon (2016 Remaster)",
     "artist": "Trans-Siberian Orchestra",
     "chart": "US Top 200",
-    "old_position": 125,
-    "new_position": 106,
-    "jump": 19,
-    "date": "2026-11-29"
-  },
-  {
-    "tier": "Strong spike",
-    "track": "vintage vuitton",
-    "artist": "earfzilla",
-    "chart": "US Top 200",
-    "old_position": 131,
-    "new_position": 107,
-    "jump": 24,
-    "date": "2026-11-29"
-  },
-  {
-    "tier": "Emerging spike",
-    "track": "Dead Fresh",
-    "artist": "Lil Baby",
-    "chart": "US Top 200",
-    "old_position": 130,
-    "new_position": 111,
-    "jump": 19,
-    "date": "2026-11-29"
-  },
-  {
-    "tier": "Emerging spike",
-    "track": "Strawberries",
-    "artist": "Caamp",
-    "chart": "US Top 200",
-    "old_position": 129,
-    "new_position": 116,
-    "jump": 13,
-    "date": "2026-11-29"
+    "old_position": 106,
+    "new_position": 96,
+    "jump": 10,
+    "date": "2026-12-01"
   },
   {
     "tier": "Strong spike",
     "track": "Go Easy (from GTAVI: The Album)",
     "artist": "Dua Lipa",
     "chart": "US Top 200",
-    "old_position": 146,
-    "new_position": 120,
-    "jump": 26,
-    "date": "2026-11-29"
+    "old_position": 120,
+    "new_position": 97,
+    "jump": 23,
+    "date": "2026-12-01"
   },
   {
-    "tier": "Emerging spike",
+    "tier": "Strong spike",
     "track": "Underneath the Tree",
     "artist": "Kelly Clarkson",
     "chart": "US Top 200",
-    "old_position": 139,
-    "new_position": 125,
+    "old_position": 125,
+    "new_position": 99,
+    "jump": 26,
+    "date": "2026-12-01"
+  },
+  {
+    "tier": "Emerging spike",
+    "track": "Strawberries",
+    "artist": "Caamp",
+    "chart": "US Top 200",
+    "old_position": 116,
+    "new_position": 102,
     "jump": 14,
-    "date": "2026-11-29"
+    "date": "2026-12-01"
   },
   {
     "tier": "Major breakout",
-    "track": "Happy Together",
-    "artist": "The Turtles",
+    "track": "Party En Mi Casa",
+    "artist": "Kreizy k, Alofoke Music & Yoan Retro",
     "chart": "US Top 200",
-    "old_position": 171,
-    "new_position": 128,
-    "jump": 43,
-    "date": "2026-11-29"
-  },
-  {
-    "tier": "New entry",
-    "track": "Christmas Wrapping (Single Edit)",
-    "artist": "The Waitresses",
-    "chart": "US Top 200",
-    "old_position": null,
-    "new_position": 130,
-    "jump": null,
-    "date": "2026-11-29"
+    "old_position": 154,
+    "new_position": 104,
+    "jump": 50,
+    "date": "2026-12-01"
   },
   {
     "tier": "Strong spike",
     "track": "Lovely Day",
     "artist": "Bill Withers",
     "chart": "US Top 200",
-    "old_position": 169,
-    "new_position": 135,
-    "jump": 34,
-    "date": "2026-11-29"
-  },
-  {
-    "tier": "Strong spike",
-    "track": "Hit 'Em Up Style (Oops!)",
-    "artist": "Blu Cantrell",
-    "chart": "US Top 200",
-    "old_position": 176,
-    "new_position": 139,
-    "jump": 37,
-    "date": "2026-11-29"
+    "old_position": 135,
+    "new_position": 109,
+    "jump": 26,
+    "date": "2026-12-01"
   },
   {
     "tier": "Strong spike",
     "track": "All I Want for Christmas Is You",
     "artist": "Mariah Carey",
     "chart": "US Top 200",
-    "old_position": 161,
-    "new_position": 141,
-    "jump": 20,
-    "date": "2026-11-29"
-  },
-  {
-    "tier": "New entry",
-    "track": "I Will Survive",
-    "artist": "Gloria Gaynor",
-    "chart": "US Top 200",
-    "old_position": null,
-    "new_position": 143,
-    "jump": null,
-    "date": "2026-11-29"
+    "old_position": 141,
+    "new_position": 111,
+    "jump": 30,
+    "date": "2026-12-01"
   },
   {
     "tier": "Strong spike",
-    "track": "Quebec",
-    "artist": "Drake",
+    "track": "Hit 'Em Up Style (Oops!)",
+    "artist": "Blu Cantrell",
     "chart": "US Top 200",
-    "old_position": 175,
-    "new_position": 145,
-    "jump": 30,
-    "date": "2026-11-29"
+    "old_position": 139,
+    "new_position": 112,
+    "jump": 27,
+    "date": "2026-12-01"
   },
   {
-    "tier": "New entry",
-    "track": "Party En Mi Casa",
-    "artist": "Kreizy k, Alofoke Music & Yoan Retro",
-    "chart": "US Top 200",
-    "old_position": null,
-    "new_position": 154,
-    "jump": null,
-    "date": "2026-11-29"
-  },
-  {
-    "tier": "Major breakout",
+    "tier": "Strong spike",
     "track": "Christmas Eve / Sarajevo 12/24 (Narrated Version)",
     "artist": "Trans-Siberian Orchestra",
     "chart": "US Top 200",
-    "old_position": 198,
-    "new_position": 155,
-    "jump": 43,
-    "date": "2026-11-29"
+    "old_position": 155,
+    "new_position": 117,
+    "jump": 38,
+    "date": "2026-12-01"
   },
   {
     "tier": "Strong spike",
     "track": "Santa Tell Me",
     "artist": "Ariana Grande",
     "chart": "US Top 200",
-    "old_position": 188,
-    "new_position": 164,
-    "jump": 24,
-    "date": "2026-11-29"
+    "old_position": 164,
+    "new_position": 127,
+    "jump": 37,
+    "date": "2026-12-01"
   },
   {
     "tier": "New entry",
+    "track": "Yesterday (From the Motion Picture All For Christmas)",
+    "artist": "Anthony Schreuders",
+    "chart": "US Top 200",
+    "old_position": null,
+    "new_position": 132,
+    "jump": null,
+    "date": "2026-12-01"
+  },
+  {
+    "tier": "Strong spike",
+    "track": "Trophy",
+    "artist": "Leon Thomas",
+    "chart": "US Top 200",
+    "old_position": 158,
+    "new_position": 138,
+    "jump": 20,
+    "date": "2026-12-01"
+  },
+  {
+    "tier": "New entry",
+    "track": "Mi Chico (Jason Derulo x Melody Version)",
+    "artist": "DJ Goja, Jason Derulo & Melody",
+    "chart": "US Top 200",
+    "old_position": null,
+    "new_position": 142,
+    "jump": null,
+    "date": "2026-12-01"
+  },
+  {
+    "tier": "Strong spike",
     "track": "Closer to Fine",
     "artist": "Indigo Girls",
     "chart": "US Top 200",
-    "old_position": null,
-    "new_position": 167,
-    "jump": null,
-    "date": "2026-11-29"
+    "old_position": 167,
+    "new_position": 146,
+    "jump": 21,
+    "date": "2026-12-01"
   },
   {
     "tier": "New entry",
-    "track": "All Star",
-    "artist": "Smash Mouth",
+    "track": "Neblina (feat. Ovy On the Drums)",
+    "artist": "Anuel AA",
     "chart": "US Top 200",
     "old_position": null,
-    "new_position": 169,
+    "new_position": 150,
     "jump": null,
-    "date": "2026-11-29"
+    "date": "2026-12-01"
+  },
+  {
+    "tier": "Strong spike",
+    "track": "Lose Control",
+    "artist": "Teddy Swims",
+    "chart": "US Top 200",
+    "old_position": 185,
+    "new_position": 151,
+    "jump": 34,
+    "date": "2026-12-01"
+  },
+  {
+    "tier": "New entry",
+    "track": "Normal Girl (Edit) [Mixed]",
+    "artist": "SZA",
+    "chart": "US Top 200",
+    "old_position": null,
+    "new_position": 162,
+    "jump": null,
+    "date": "2026-12-01"
+  },
+  {
+    "tier": "Strong spike",
+    "track": "A Xon De Que",
+    "artist": "Feid",
+    "chart": "US Top 200",
+    "old_position": 187,
+    "new_position": 163,
+    "jump": 24,
+    "date": "2026-12-01"
+  },
+  {
+    "tier": "Emerging spike",
+    "track": "These Are Days",
+    "artist": "10,000 Maniacs",
+    "chart": "US Top 200",
+    "old_position": 183,
+    "new_position": 164,
+    "jump": 19,
+    "date": "2026-12-01"
+  },
+  {
+    "tier": "New entry",
+    "track": "Empty Words",
+    "artist": "Corey Kent",
+    "chart": "US Top 200",
+    "old_position": null,
+    "new_position": 165,
+    "jump": null,
+    "date": "2026-12-01"
   },
   {
     "tier": "Emerging spike",
     "track": "De Amanecía",
     "artist": "Yoan Retro, Kreizy k & Malcom Produce",
     "chart": "US Top 200",
-    "old_position": 192,
-    "new_position": 182,
-    "jump": 10,
-    "date": "2026-11-29"
+    "old_position": 182,
+    "new_position": 171,
+    "jump": 11,
+    "date": "2026-12-01"
   },
   {
     "tier": "New entry",
-    "track": "These Are Days",
-    "artist": "10,000 Maniacs",
+    "track": "Santa, Can't You Hear Me",
+    "artist": "Kelly Clarkson & Ariana Grande",
     "chart": "US Top 200",
     "old_position": null,
-    "new_position": 183,
+    "new_position": 175,
     "jump": null,
-    "date": "2026-11-29"
+    "date": "2026-12-01"
   },
   {
     "tier": "New entry",
-    "track": "Lose Control",
-    "artist": "Teddy Swims",
+    "track": "Christmas (Baby Please Come Home)",
+    "artist": "Darlene Love",
     "chart": "US Top 200",
     "old_position": null,
-    "new_position": 185,
+    "new_position": 186,
     "jump": null,
-    "date": "2026-11-29"
+    "date": "2026-12-01"
   },
   {
     "tier": "New entry",
-    "track": "A Xon De Que",
-    "artist": "Feid",
+    "track": "wait relaxing",
+    "artist": "MORIOX KIDS",
     "chart": "US Top 200",
     "old_position": null,
-    "new_position": 187,
+    "new_position": 194,
     "jump": null,
-    "date": "2026-11-29"
+    "date": "2026-12-01"
   },
   {
     "tier": "New entry",
-    "track": "Que Sera Sera",
-    "artist": "Pixies",
+    "track": "Wandering Star",
+    "artist": "Portishead",
     "chart": "US Top 200",
     "old_position": null,
-    "new_position": 188,
+    "new_position": 197,
     "jump": null,
-    "date": "2026-11-29"
+    "date": "2026-12-01"
   },
   {
     "tier": "New entry",
-    "track": "Pour Some Sugar On Me",
-    "artist": "Def Leppard",
+    "track": "Cuando No Era Cantante",
+    "artist": "El Bogueto & Yung Beef",
     "chart": "US Top 200",
     "old_position": null,
-    "new_position": 198,
+    "new_position": 199,
     "jump": null,
-    "date": "2026-11-29"
+    "date": "2026-12-01"
   }
 ]
