@@ -1,12 +1,342 @@
 [
   {
+    "tier": "Emerging spike",
+    "track": "Crush (feat. Usher)",
+    "artist": "Yuna",
+    "chart": "US Top 200",
+    "old_position": 18,
+    "new_position": 8,
+    "jump": 10,
+    "date": "2026-12-16"
+  },
+  {
     "tier": "Strong spike",
     "track": "All Caps",
     "artist": "Madvillain",
     "chart": "US Top 200",
     "old_position": 53,
-    "new_position": 33,
-    "jump": 20,
+    "new_position": 29,
+    "jump": 24,
+    "date": "2026-12-16"
+  },
+  {
+    "tier": "Emerging spike",
+    "track": "Sorry Not Sorry",
+    "artist": "Demi Lovato",
+    "chart": "US Top 200",
+    "old_position": 60,
+    "new_position": 46,
+    "jump": 14,
+    "date": "2026-12-16"
+  },
+  {
+    "tier": "New entry",
+    "track": "Vuelve",
+    "artist": "Anuel AA",
+    "chart": "US Top 200",
+    "old_position": null,
+    "new_position": 85,
+    "jump": null,
+    "date": "2026-12-16"
+  },
+  {
+    "tier": "Emerging spike",
+    "track": "A Holly Jolly Christmas (Single Version)",
+    "artist": "Burl Ives",
+    "chart": "US Top 200",
+    "old_position": 105,
+    "new_position": 88,
+    "jump": 17,
+    "date": "2026-12-16"
+  },
+  {
+    "tier": "Emerging spike",
+    "track": "It's the Most Wonderful Time of the Year",
+    "artist": "Andy Williams",
+    "chart": "US Top 200",
+    "old_position": 102,
+    "new_position": 89,
+    "jump": 13,
+    "date": "2026-12-16"
+  },
+  {
+    "tier": "Emerging spike",
+    "track": "Do They Know It's Christmas? (1984 Version)",
+    "artist": "Band Aid",
+    "chart": "US Top 200",
+    "old_position": 106,
+    "new_position": 95,
+    "jump": 11,
+    "date": "2026-12-16"
+  },
+  {
+    "tier": "Strong spike",
+    "track": "Bestfriends",
+    "artist": "DaBoii",
+    "chart": "US Top 200",
+    "old_position": 126,
+    "new_position": 97,
+    "jump": 29,
+    "date": "2026-12-16"
+  },
+  {
+    "tier": "Emerging spike",
+    "track": "Someone Like You",
+    "artist": "Van Morrison",
+    "chart": "US Top 200",
+    "old_position": 109,
+    "new_position": 99,
+    "jump": 10,
+    "date": "2026-12-16"
+  },
+  {
+    "tier": "Emerging spike",
+    "track": "ATRAVESAO",
+    "artist": "Rey Quinto & Peso Pluma",
+    "chart": "US Top 200",
+    "old_position": 117,
+    "new_position": 104,
+    "jump": 13,
+    "date": "2026-12-16"
+  },
+  {
+    "tier": "Emerging spike",
+    "track": "take me home (4 christmas)",
+    "artist": "Olivia Rodrigo",
+    "chart": "US Top 200",
+    "old_position": 121,
+    "new_position": 105,
+    "jump": 16,
+    "date": "2026-12-16"
+  },
+  {
+    "tier": "Strong spike",
+    "track": "The Wind",
+    "artist": "Cat Stevens",
+    "chart": "US Top 200",
+    "old_position": 140,
+    "new_position": 114,
+    "jump": 26,
+    "date": "2026-12-16"
+  },
+  {
+    "tier": "Emerging spike",
+    "track": "It's Beginning To Look a Lot Like Christmas",
+    "artist": "Michael Bubl\u00e9",
+    "chart": "US Top 200",
+    "old_position": 134,
+    "new_position": 123,
+    "jump": 11,
+    "date": "2026-12-16"
+  },
+  {
+    "tier": "Emerging spike",
+    "track": "8 Days of Christmas",
+    "artist": "Destiny's Child",
+    "chart": "US Top 200",
+    "old_position": 143,
+    "new_position": 133,
+    "jump": 10,
+    "date": "2026-12-16"
+  },
+  {
+    "tier": "Emerging spike",
+    "track": "Santa Claus Is Coming To Town",
+    "artist": "Jackson 5",
+    "chart": "US Top 200",
+    "old_position": 147,
+    "new_position": 135,
+    "jump": 12,
+    "date": "2026-12-16"
+  },
+  {
+    "tier": "Strong spike",
+    "track": "Forget",
+    "artist": "Pogo",
+    "chart": "US Top 200",
+    "old_position": 160,
+    "new_position": 138,
+    "jump": 22,
+    "date": "2026-12-16"
+  },
+  {
+    "tier": "Emerging spike",
+    "track": "DJ Play A Christmas Song",
+    "artist": "Cher",
+    "chart": "US Top 200",
+    "old_position": 151,
+    "new_position": 140,
+    "jump": 11,
+    "date": "2026-12-16"
+  },
+  {
+    "tier": "Emerging spike",
+    "track": "Lightning Crashes",
+    "artist": "LIVE",
+    "chart": "US Top 200",
+    "old_position": 153,
+    "new_position": 141,
+    "jump": 12,
+    "date": "2026-12-16"
+  },
+  {
+    "tier": "Emerging spike",
+    "track": "I'm with You",
+    "artist": "Avril Lavigne",
+    "chart": "US Top 200",
+    "old_position": 154,
+    "new_position": 144,
+    "jump": 10,
+    "date": "2026-12-16"
+  },
+  {
+    "tier": "Major breakout",
+    "track": "Rise Slow",
+    "artist": "Kimo Sounds",
+    "chart": "US Top 200",
+    "old_position": 192,
+    "new_position": 148,
+    "jump": 44,
+    "date": "2026-12-16"
+  },
+  {
+    "tier": "Strong spike",
+    "track": "Black Leaves",
+    "artist": "KIRBY",
+    "chart": "US Top 200",
+    "old_position": 172,
+    "new_position": 151,
+    "jump": 21,
+    "date": "2026-12-16"
+  },
+  {
+    "tier": "Strong spike",
+    "track": "Bad At Leaving",
+    "artist": "Mila Dior",
+    "chart": "US Top 200",
+    "old_position": 190,
+    "new_position": 159,
+    "jump": 31,
+    "date": "2026-12-16"
+  },
+  {
+    "tier": "Emerging spike",
+    "track": "Return of the Mack (C&J Radio Edit)",
+    "artist": "Mark Morrison",
+    "chart": "US Top 200",
+    "old_position": 180,
+    "new_position": 168,
+    "jump": 12,
+    "date": "2026-12-16"
+  },
+  {
+    "tier": "Emerging spike",
+    "track": "Happy Holiday / The Holiday Season",
+    "artist": "Andy Williams",
+    "chart": "US Top 200",
+    "old_position": 188,
+    "new_position": 174,
+    "jump": 14,
+    "date": "2026-12-16"
+  },
+  {
+    "tier": "Emerging spike",
+    "track": "All Alone on Christmas",
+    "artist": "Darlene Love",
+    "chart": "US Top 200",
+    "old_position": 199,
+    "new_position": 182,
+    "jump": 17,
+    "date": "2026-12-16"
+  },
+  {
+    "tier": "Emerging spike",
+    "track": "Silent Night",
+    "artist": "The Temptations",
+    "chart": "US Top 200",
+    "old_position": 197,
+    "new_position": 185,
+    "jump": 12,
+    "date": "2026-12-16"
+  },
+  {
+    "tier": "New entry",
+    "track": "Good Day",
+    "artist": "Nappy Roots",
+    "chart": "US Top 200",
+    "old_position": null,
+    "new_position": 186,
+    "jump": null,
+    "date": "2026-12-16"
+  },
+  {
+    "tier": "New entry",
+    "track": "03' Bonnie & Clyde (feat. Beyonc\u00e9 Knowles)",
+    "artist": "JA\u0178-Z",
+    "chart": "US Top 200",
+    "old_position": null,
+    "new_position": 188,
+    "jump": null,
+    "date": "2026-12-16"
+  },
+  {
+    "tier": "New entry",
+    "track": "I Want a Hippopotamus for Christmas (Hippo the Hero)",
+    "artist": "Gayla Peevey",
+    "chart": "US Top 200",
+    "old_position": null,
+    "new_position": 189,
+    "jump": null,
+    "date": "2026-12-16"
+  },
+  {
+    "tier": "New entry",
+    "track": "Murda Bend",
+    "artist": "Jhonniedamnd",
+    "chart": "US Top 200",
+    "old_position": null,
+    "new_position": 191,
+    "jump": null,
+    "date": "2026-12-16"
+  },
+  {
+    "tier": "New entry",
+    "track": "White Christmas",
+    "artist": "The Drifters",
+    "chart": "US Top 200",
+    "old_position": null,
+    "new_position": 192,
+    "jump": null,
+    "date": "2026-12-16"
+  },
+  {
+    "tier": "New entry",
+    "track": "Summer anthem (feat. Babyblink, 6kFly)",
+    "artist": "Sk4n0",
+    "chart": "US Top 200",
+    "old_position": null,
+    "new_position": 194,
+    "jump": null,
+    "date": "2026-12-16"
+  },
+  {
+    "tier": "New entry",
+    "track": "2 MUCH $ (feat. THE-DREAM)",
+    "artist": "Don Toliver",
+    "chart": "US Top 200",
+    "old_position": null,
+    "new_position": 197,
+    "jump": null,
+    "date": "2026-12-16"
+  },
+  {
+    "tier": "New entry",
+    "track": "Livin' On a Prayer",
+    "artist": "Bon Jovi",
+    "chart": "US Top 200",
+    "old_position": null,
+    "new_position": 199,
+    "jump": null,
     "date": "2026-12-16"
   }
 ]
