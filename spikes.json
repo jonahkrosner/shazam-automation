@@ -1,322 +1,362 @@
 [
   {
-    "tier": "New entry",
-    "track": "Exit",
-    "artist": "Big 1400 Red",
-    "chart": "US Top 200",
-    "old_position": null,
-    "new_position": 24,
-    "jump": null,
-    "date": "2026-12-18"
-  },
-  {
-    "tier": "Emerging spike",
-    "track": "All Caps",
-    "artist": "Madvillain",
-    "chart": "US Top 200",
-    "old_position": 39,
-    "new_position": 26,
-    "jump": 13,
-    "date": "2026-12-18"
-  },
-  {
-    "tier": "Major breakout",
+    "tier": "Strong spike",
     "track": "The End Of The World (From “Avengers: Doomsday”)",
     "artist": "SIENNA SPIRO",
     "chart": "US Top 200",
-    "old_position": 83,
-    "new_position": 35,
-    "jump": 48,
-    "date": "2026-12-18"
+    "old_position": 35,
+    "new_position": 1,
+    "jump": 34,
+    "date": "2026-12-19"
+  },
+  {
+    "tier": "Strong spike",
+    "track": "All Caps",
+    "artist": "Madvillain",
+    "chart": "US Top 200",
+    "old_position": 32,
+    "new_position": 4,
+    "jump": 28,
+    "date": "2026-12-19"
   },
   {
     "tier": "Emerging spike",
-    "track": "Jingle Bell Rock",
-    "artist": "Bobby Helms",
+    "track": "You Make It Feel Like Christmas (feat. Blake Shelton)",
+    "artist": "Gwen Stefani",
     "chart": "US Top 200",
-    "old_position": 46,
-    "new_position": 36,
+    "old_position": 65,
+    "new_position": 55,
     "jump": 10,
-    "date": "2026-12-18"
+    "date": "2026-12-19"
   },
   {
     "tier": "Emerging spike",
     "track": "A Holly Jolly Christmas (Single Version)",
     "artist": "Burl Ives",
     "chart": "US Top 200",
-    "old_position": 82,
-    "new_position": 72,
-    "jump": 10,
-    "date": "2026-12-18"
+    "old_position": 72,
+    "new_position": 58,
+    "jump": 14,
+    "date": "2026-12-19"
   },
   {
     "tier": "Emerging spike",
-    "track": "Do They Know It's Christmas? (1984 Version)",
-    "artist": "Band Aid",
+    "track": "It's the Most Wonderful Time of the Year",
+    "artist": "Andy Williams",
     "chart": "US Top 200",
-    "old_position": 84,
-    "new_position": 73,
-    "jump": 11,
-    "date": "2026-12-18"
+    "old_position": 75,
+    "new_position": 62,
+    "jump": 13,
+    "date": "2026-12-19"
   },
   {
-    "tier": "Emerging spike",
-    "track": "Like It's Christmas",
-    "artist": "Jonas Brothers",
+    "tier": "Major breakout",
+    "track": "Believe For It",
+    "artist": "CeCe Winans",
     "chart": "US Top 200",
-    "old_position": 96,
-    "new_position": 85,
-    "jump": 11,
-    "date": "2026-12-18"
-  },
-  {
-    "tier": "Strong spike",
-    "track": "All There (feat. Bankroll Fresh)",
-    "artist": "Jeezy",
-    "chart": "US Top 200",
-    "old_position": 119,
-    "new_position": 91,
-    "jump": 28,
-    "date": "2026-12-18"
+    "old_position": 183,
+    "new_position": 68,
+    "jump": 115,
+    "date": "2026-12-19"
   },
   {
     "tier": "Emerging spike",
     "track": "Happy Xmas (War Is Over)",
     "artist": "John Lennon, The Plastic Ono Band, Yoko Ono & The Harlem Community Choir",
     "chart": "US Top 200",
-    "old_position": 108,
-    "new_position": 94,
-    "jump": 14,
-    "date": "2026-12-18"
+    "old_position": 94,
+    "new_position": 82,
+    "jump": 12,
+    "date": "2026-12-19"
   },
   {
     "tier": "Emerging spike",
     "track": "It's Beginning To Look a Lot Like Christmas",
     "artist": "Michael Bublé",
     "chart": "US Top 200",
-    "old_position": 110,
-    "new_position": 100,
+    "old_position": 100,
+    "new_position": 90,
     "jump": 10,
-    "date": "2026-12-18"
+    "date": "2026-12-19"
   },
   {
     "tier": "Emerging spike",
     "track": "I Saw Mommy Kissing Santa Claus",
     "artist": "Jackson 5",
     "chart": "US Top 200",
-    "old_position": 118,
-    "new_position": 104,
-    "jump": 14,
-    "date": "2026-12-18"
+    "old_position": 104,
+    "new_position": 92,
+    "jump": 12,
+    "date": "2026-12-19"
   },
   {
     "tier": "Emerging spike",
-    "track": "Yeeha",
-    "artist": "LAYA",
+    "track": "8 Days of Christmas",
+    "artist": "Destiny's Child",
     "chart": "US Top 200",
-    "old_position": 125,
-    "new_position": 106,
-    "jump": 19,
-    "date": "2026-12-18"
+    "old_position": 117,
+    "new_position": 101,
+    "jump": 16,
+    "date": "2026-12-19"
   },
   {
     "tier": "Strong spike",
-    "track": "Be Mine for Christmas (feat. Ledisi)",
-    "artist": "Kem",
-    "chart": "US Top 200",
-    "old_position": 141,
-    "new_position": 112,
-    "jump": 29,
-    "date": "2026-12-18"
-  },
-  {
-    "tier": "Emerging spike",
-    "track": "Black Leaves",
-    "artist": "KIRBY",
-    "chart": "US Top 200",
-    "old_position": 133,
-    "new_position": 123,
-    "jump": 10,
-    "date": "2026-12-18"
-  },
-  {
-    "tier": "Emerging spike",
     "track": "Christmas All Over Again",
     "artist": "Tom Petty & The Heartbreakers",
     "chart": "US Top 200",
-    "old_position": 142,
-    "new_position": 124,
-    "jump": 18,
-    "date": "2026-12-18"
+    "old_position": 124,
+    "new_position": 103,
+    "jump": 21,
+    "date": "2026-12-19"
   },
   {
     "tier": "Strong spike",
     "track": "You're a Mean One Mister Grinch (The Grinch Who Stole Christmas)",
     "artist": "Allan Sherman",
     "chart": "US Top 200",
-    "old_position": 149,
-    "new_position": 128,
-    "jump": 21,
-    "date": "2026-12-18"
-  },
-  {
-    "tier": "Strong spike",
-    "track": "Good Day",
-    "artist": "Nappy Roots",
-    "chart": "US Top 200",
-    "old_position": 159,
-    "new_position": 137,
-    "jump": 22,
-    "date": "2026-12-18"
+    "old_position": 128,
+    "new_position": 105,
+    "jump": 23,
+    "date": "2026-12-19"
   },
   {
     "tier": "Emerging spike",
-    "track": "All Alone on Christmas",
-    "artist": "Darlene Love",
+    "track": "Santa Claus Is Coming To Town",
+    "artist": "Jackson 5",
     "chart": "US Top 200",
-    "old_position": 162,
-    "new_position": 146,
-    "jump": 16,
-    "date": "2026-12-18"
+    "old_position": 126,
+    "new_position": 109,
+    "jump": 17,
+    "date": "2026-12-19"
   },
   {
     "tier": "Strong spike",
     "track": "I Want a Hippopotamus for Christmas (Hippo the Hero)",
     "artist": "Gayla Peevey",
     "chart": "US Top 200",
-    "old_position": 179,
-    "new_position": 147,
-    "jump": 32,
-    "date": "2026-12-18"
+    "old_position": 147,
+    "new_position": 116,
+    "jump": 31,
+    "date": "2026-12-19"
   },
   {
     "tier": "Emerging spike",
-    "track": "Parking Lot Pimpin",
-    "artist": "Monaleo",
+    "track": "All Alone on Christmas",
+    "artist": "Darlene Love",
     "chart": "US Top 200",
-    "old_position": 163,
-    "new_position": 151,
-    "jump": 12,
-    "date": "2026-12-18"
-  },
-  {
-    "tier": "Strong spike",
-    "track": "Easy Lover",
-    "artist": "Philip Bailey & Phil Collins",
-    "chart": "US Top 200",
-    "old_position": 176,
-    "new_position": 156,
-    "jump": 20,
-    "date": "2026-12-18"
-  },
-  {
-    "tier": "Emerging spike",
-    "track": "Happy Holiday / The Holiday Season",
-    "artist": "Andy Williams",
-    "chart": "US Top 200",
-    "old_position": 167,
-    "new_position": 157,
-    "jump": 10,
-    "date": "2026-12-18"
+    "old_position": 146,
+    "new_position": 130,
+    "jump": 16,
+    "date": "2026-12-19"
   },
   {
     "tier": "Strong spike",
     "track": "shots for you",
     "artist": "Bc Tray",
     "chart": "US Top 200",
-    "old_position": 194,
-    "new_position": 158,
-    "jump": 36,
-    "date": "2026-12-18"
+    "old_position": 158,
+    "new_position": 131,
+    "jump": 27,
+    "date": "2026-12-19"
+  },
+  {
+    "tier": "New entry",
+    "track": "Dearly Beloved (feat. Jamie Foxx)",
+    "artist": "Wale",
+    "chart": "US Top 200",
+    "old_position": null,
+    "new_position": 132,
+    "jump": null,
+    "date": "2026-12-19"
+  },
+  {
+    "tier": "New entry",
+    "track": "Back In Black",
+    "artist": "AC/DC",
+    "chart": "US Top 200",
+    "old_position": null,
+    "new_position": 135,
+    "jump": null,
+    "date": "2026-12-19"
+  },
+  {
+    "tier": "Emerging spike",
+    "track": "Return of the Mack (C&J Radio Edit)",
+    "artist": "Mark Morrison",
+    "chart": "US Top 200",
+    "old_position": 149,
+    "new_position": 136,
+    "jump": 13,
+    "date": "2026-12-19"
+  },
+  {
+    "tier": "Emerging spike",
+    "track": "Happy Holiday / The Holiday Season",
+    "artist": "Andy Williams",
+    "chart": "US Top 200",
+    "old_position": 157,
+    "new_position": 142,
+    "jump": 15,
+    "date": "2026-12-19"
   },
   {
     "tier": "Strong spike",
-    "track": "Hemorrhage (In My Hands)",
-    "artist": "Fuel",
-    "chart": "US Top 200",
-    "old_position": 180,
-    "new_position": 159,
-    "jump": 21,
-    "date": "2026-12-18"
-  },
-  {
-    "tier": "New entry",
     "track": "Jenny (I Wanna Ruin Our Friendship)",
     "artist": "Studio Killers",
     "chart": "US Top 200",
-    "old_position": null,
-    "new_position": 170,
-    "jump": null,
-    "date": "2026-12-18"
+    "old_position": 170,
+    "new_position": 143,
+    "jump": 27,
+    "date": "2026-12-19"
   },
   {
-    "tier": "New entry",
-    "track": "Believe For It",
-    "artist": "CeCe Winans",
-    "chart": "US Top 200",
-    "old_position": null,
-    "new_position": 183,
-    "jump": null,
-    "date": "2026-12-18"
-  },
-  {
-    "tier": "New entry",
+    "tier": "Strong spike",
     "track": "Give It to Me Baby",
     "artist": "Rick James",
     "chart": "US Top 200",
-    "old_position": null,
-    "new_position": 184,
-    "jump": null,
-    "date": "2026-12-18"
+    "old_position": 184,
+    "new_position": 154,
+    "jump": 30,
+    "date": "2026-12-19"
+  },
+  {
+    "tier": "Emerging spike",
+    "track": "White Christmas (feat. Clyde McPhatter & Bill Pinkney)",
+    "artist": "The Drifters",
+    "chart": "US Top 200",
+    "old_position": 169,
+    "new_position": 156,
+    "jump": 13,
+    "date": "2026-12-19"
+  },
+  {
+    "tier": "Emerging spike",
+    "track": "White Christmas",
+    "artist": "The Drifters",
+    "chart": "US Top 200",
+    "old_position": 175,
+    "new_position": 161,
+    "jump": 14,
+    "date": "2026-12-19"
+  },
+  {
+    "tier": "Emerging spike",
+    "track": "Linus And Lucy",
+    "artist": "Vince Guaraldi Trio",
+    "chart": "US Top 200",
+    "old_position": 181,
+    "new_position": 162,
+    "jump": 19,
+    "date": "2026-12-19"
+  },
+  {
+    "tier": "Strong spike",
+    "track": "Summer anthem (feat. Babyblink, 6kFly)",
+    "artist": "Sk4n0",
+    "chart": "US Top 200",
+    "old_position": 193,
+    "new_position": 163,
+    "jump": 30,
+    "date": "2026-12-19"
+  },
+  {
+    "tier": "Strong spike",
+    "track": "Power",
+    "artist": "Young Thug",
+    "chart": "US Top 200",
+    "old_position": 199,
+    "new_position": 174,
+    "jump": 25,
+    "date": "2026-12-19"
   },
   {
     "tier": "New entry",
-    "track": "Dainty Flower Song",
-    "artist": "Holidays in United States",
+    "track": "Santa's Coming For Us",
+    "artist": "Sia",
     "chart": "US Top 200",
     "old_position": null,
-    "new_position": 191,
+    "new_position": 177,
     "jump": null,
-    "date": "2026-12-18"
+    "date": "2026-12-19"
   },
   {
     "tier": "New entry",
+    "track": "BANKS HOUSE",
+    "artist": "Fatt Smaxk",
+    "chart": "US Top 200",
+    "old_position": null,
+    "new_position": 179,
+    "jump": null,
+    "date": "2026-12-19"
+  },
+  {
+    "tier": "Emerging spike",
     "track": "Hallelujah",
     "artist": "Pentatonix",
     "chart": "US Top 200",
-    "old_position": null,
-    "new_position": 194,
-    "jump": null,
-    "date": "2026-12-18"
+    "old_position": 194,
+    "new_position": 181,
+    "jump": 13,
+    "date": "2026-12-19"
   },
   {
     "tier": "New entry",
-    "track": "This Is the Day",
-    "artist": "The The",
+    "track": "A Great Work",
+    "artist": "Brian Courtney Wilson",
+    "chart": "US Top 200",
+    "old_position": null,
+    "new_position": 187,
+    "jump": null,
+    "date": "2026-12-19"
+  },
+  {
+    "tier": "New entry",
+    "track": "Rockin' Around the Christmas Tree",
+    "artist": "Brenda Lee",
+    "chart": "US Top 200",
+    "old_position": null,
+    "new_position": 188,
+    "jump": null,
+    "date": "2026-12-19"
+  },
+  {
+    "tier": "New entry",
+    "track": "Blue Christmas",
+    "artist": "Elvis Presley",
+    "chart": "US Top 200",
+    "old_position": null,
+    "new_position": 190,
+    "jump": null,
+    "date": "2026-12-19"
+  },
+  {
+    "tier": "New entry",
+    "track": "Santa Claus Is Comin' to Town (Live at C.W. Post College, Greenvale, NY - December 1975)",
+    "artist": "Bruce Springsteen",
+    "chart": "US Top 200",
+    "old_position": null,
+    "new_position": 192,
+    "jump": null,
+    "date": "2026-12-19"
+  },
+  {
+    "tier": "New entry",
+    "track": "My Father",
+    "artist": "Myk LO",
     "chart": "US Top 200",
     "old_position": null,
     "new_position": 198,
     "jump": null,
-    "date": "2026-12-18"
+    "date": "2026-12-19"
   },
   {
     "tier": "New entry",
-    "track": "Power",
-    "artist": "Young Thug",
-    "chart": "US Top 200",
-    "old_position": null,
-    "new_position": 199,
-    "jump": null,
-    "date": "2026-12-18"
-  },
-  {
-    "tier": "New entry",
-    "track": "Broken Window Serenade",
-    "artist": "Whiskey Myers",
+    "track": "All I Need Is Somebody (Explicit)",
+    "artist": "French Montana, Max B & Jamie Foxx",
     "chart": "US Top 200",
     "old_position": null,
     "new_position": 200,
     "jump": null,
-    "date": "2026-12-18"
+    "date": "2026-12-19"
   }
 ]
