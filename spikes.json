@@ -4,279 +4,269 @@
     "track": "All Caps",
     "artist": "Madvillain",
     "chart": "US Top 200",
-    "old_position": 56,
+    "old_position": 101,
     "new_position": 2,
-    "jump": 54,
-    "date": "2026-12-20"
+    "jump": 99,
+    "date": "2026-12-21"
   },
   {
-    "tier": "Strong spike",
+    "tier": "Emerging spike",
     "track": "Believe For It",
     "artist": "CeCe Winans",
     "chart": "US Top 200",
-    "old_position": 68,
-    "new_position": 31,
-    "jump": 37,
-    "date": "2026-12-20"
+    "old_position": 31,
+    "new_position": 13,
+    "jump": 18,
+    "date": "2026-12-21"
   },
   {
-    "tier": "Emerging spike",
-    "track": "Burn This Shit Down (from GTAVI: The Album)",
-    "artist": "Travis Scott",
-    "chart": "US Top 200",
-    "old_position": 65,
-    "new_position": 53,
-    "jump": 12,
-    "date": "2026-12-20"
-  },
-  {
-    "tier": "Major breakout",
+    "tier": "Strong spike",
     "track": "Back In Black",
     "artist": "AC/DC",
     "chart": "US Top 200",
-    "old_position": 135,
-    "new_position": 60,
-    "jump": 75,
-    "date": "2026-12-20"
+    "old_position": 60,
+    "new_position": 31,
+    "jump": 29,
+    "date": "2026-12-21"
   },
   {
-    "tier": "Emerging spike",
-    "track": "Don't Speak",
-    "artist": "No Doubt",
-    "chart": "US Top 200",
-    "old_position": 78,
-    "new_position": 61,
-    "jump": 17,
-    "date": "2026-12-20"
-  },
-  {
-    "tier": "New entry",
+    "tier": "Strong spike",
     "track": "40 Days & 40 Nights (feat. Mea Wilkerson)",
     "artist": "Haiku, Zack Fox & P-Valley",
     "chart": "US Top 200",
-    "old_position": null,
-    "new_position": 66,
-    "jump": null,
-    "date": "2026-12-20"
+    "old_position": 66,
+    "new_position": 40,
+    "jump": 26,
+    "date": "2026-12-21"
   },
   {
-    "tier": "Major breakout",
+    "tier": "Strong spike",
     "track": "My Father",
     "artist": "Myk LO",
     "chart": "US Top 200",
-    "old_position": 198,
-    "new_position": 73,
-    "jump": 125,
-    "date": "2026-12-20"
+    "old_position": 73,
+    "new_position": 42,
+    "jump": 31,
+    "date": "2026-12-21"
   },
   {
-    "tier": "Emerging spike",
-    "track": "Disparate Youth",
-    "artist": "Santigold",
-    "chart": "US Top 200",
-    "old_position": 99,
-    "new_position": 88,
-    "jump": 11,
-    "date": "2026-12-20"
-  },
-  {
-    "tier": "New entry",
-    "track": "will u still be dere?",
-    "artist": "ktmelodies",
-    "chart": "US Top 200",
-    "old_position": null,
-    "new_position": 92,
-    "jump": null,
-    "date": "2026-12-20"
-  },
-  {
-    "tier": "Major breakout",
+    "tier": "Strong spike",
     "track": "A Great Work",
     "artist": "Brian Courtney Wilson",
     "chart": "US Top 200",
-    "old_position": 187,
-    "new_position": 93,
-    "jump": 94,
-    "date": "2026-12-20"
+    "old_position": 93,
+    "new_position": 60,
+    "jump": 33,
+    "date": "2026-12-21"
   },
   {
     "tier": "Strong spike",
-    "track": "Dearly Beloved (feat. Jamie Foxx)",
-    "artist": "Wale",
-    "chart": "US Top 200",
-    "old_position": 132,
-    "new_position": 99,
-    "jump": 33,
-    "date": "2026-12-20"
-  },
-  {
-    "tier": "New entry",
     "track": "did you miss me (her)",
     "artist": "Abanys",
     "chart": "US Top 200",
-    "old_position": null,
+    "old_position": 126,
+    "new_position": 87,
+    "jump": 39,
+    "date": "2026-12-21"
+  },
+  {
+    "tier": "Major breakout",
+    "track": "Golden Slumbers / Carry That Weight (Takes 1-3 / Medley)",
+    "artist": "The Beatles",
+    "chart": "US Top 200",
+    "old_position": 196,
+    "new_position": 92,
+    "jump": 104,
+    "date": "2026-12-21"
+  },
+  {
+    "tier": "Major breakout",
+    "track": "Give up the Funk (Tear the Roof Off the Sucker)",
+    "artist": "Parliament",
+    "chart": "US Top 200",
+    "old_position": 191,
+    "new_position": 103,
+    "jump": 88,
+    "date": "2026-12-21"
+  },
+  {
+    "tier": "Emerging spike",
+    "track": "shots for you",
+    "artist": "Bc Tray",
+    "chart": "US Top 200",
+    "old_position": 123,
+    "new_position": 108,
+    "jump": 15,
+    "date": "2026-12-21"
+  },
+  {
+    "tier": "Major breakout",
+    "track": "Eyes Without a Face",
+    "artist": "Billy Idol",
+    "chart": "US Top 200",
+    "old_position": 162,
+    "new_position": 112,
+    "jump": 50,
+    "date": "2026-12-21"
+  },
+  {
+    "tier": "Emerging spike",
+    "track": "Happy Holiday / The Holiday Season",
+    "artist": "Andy Williams",
+    "chart": "US Top 200",
+    "old_position": 136,
     "new_position": 126,
-    "jump": null,
-    "date": "2026-12-20"
-  },
-  {
-    "tier": "Emerging spike",
-    "track": "Jenny (I Wanna Ruin Our Friendship)",
-    "artist": "Studio Killers",
-    "chart": "US Top 200",
-    "old_position": 143,
-    "new_position": 133,
     "jump": 10,
-    "date": "2026-12-20"
+    "date": "2026-12-21"
   },
   {
     "tier": "Emerging spike",
-    "track": "Give It to Me Baby",
-    "artist": "Rick James",
+    "track": "Yeeha",
+    "artist": "LAYA",
     "chart": "US Top 200",
-    "old_position": 154,
-    "new_position": 135,
-    "jump": 19,
-    "date": "2026-12-20"
+    "old_position": 146,
+    "new_position": 134,
+    "jump": 12,
+    "date": "2026-12-21"
   },
   {
-    "tier": "Strong spike",
+    "tier": "Emerging spike",
     "track": "Power",
     "artist": "Young Thug",
     "chart": "US Top 200",
-    "old_position": 174,
-    "new_position": 153,
-    "jump": 21,
-    "date": "2026-12-20"
-  },
-  {
-    "tier": "New entry",
-    "track": "Livin' On a Prayer",
-    "artist": "Bon Jovi",
-    "chart": "US Top 200",
-    "old_position": null,
-    "new_position": 154,
-    "jump": null,
-    "date": "2026-12-20"
+    "old_position": 153,
+    "new_position": 135,
+    "jump": 18,
+    "date": "2026-12-21"
   },
   {
     "tier": "Emerging spike",
     "track": "Silent Night",
     "artist": "The Temptations",
     "chart": "US Top 200",
-    "old_position": 166,
-    "new_position": 155,
-    "jump": 11,
-    "date": "2026-12-20"
+    "old_position": 155,
+    "new_position": 137,
+    "jump": 18,
+    "date": "2026-12-21"
   },
   {
     "tier": "Emerging spike",
-    "track": "BANKS HOUSE",
-    "artist": "Fatt Smaxk",
+    "track": "White Christmas",
+    "artist": "The Drifters",
     "chart": "US Top 200",
-    "old_position": 179,
-    "new_position": 160,
-    "jump": 19,
-    "date": "2026-12-20"
+    "old_position": 156,
+    "new_position": 142,
+    "jump": 14,
+    "date": "2026-12-21"
   },
   {
-    "tier": "New entry",
-    "track": "Eyes Without a Face",
-    "artist": "Billy Idol",
+    "tier": "Strong spike",
+    "track": "Santa's Coming For Us",
+    "artist": "Sia",
     "chart": "US Top 200",
-    "old_position": null,
-    "new_position": 162,
-    "jump": null,
-    "date": "2026-12-20"
+    "old_position": 179,
+    "new_position": 144,
+    "jump": 35,
+    "date": "2026-12-21"
   },
   {
     "tier": "Emerging spike",
     "track": "Hallelujah",
     "artist": "Pentatonix",
     "chart": "US Top 200",
-    "old_position": 181,
-    "new_position": 164,
-    "jump": 17,
-    "date": "2026-12-20"
-  },
-  {
-    "tier": "Strong spike",
-    "track": "Blue Christmas",
-    "artist": "Elvis Presley",
-    "chart": "US Top 200",
-    "old_position": 190,
-    "new_position": 167,
-    "jump": 23,
-    "date": "2026-12-20"
+    "old_position": 164,
+    "new_position": 148,
+    "jump": 16,
+    "date": "2026-12-21"
   },
   {
     "tier": "Emerging spike",
-    "track": "Dainty Flower Song",
-    "artist": "Holidays in United States",
+    "track": "Linus And Lucy",
+    "artist": "Vince Guaraldi Trio",
     "chart": "US Top 200",
-    "old_position": 189,
-    "new_position": 177,
-    "jump": 12,
-    "date": "2026-12-20"
+    "old_position": 161,
+    "new_position": 150,
+    "jump": 11,
+    "date": "2026-12-21"
   },
   {
     "tier": "New entry",
-    "track": "Give up the Funk (Tear the Roof Off the Sucker)",
-    "artist": "Parliament",
-    "chart": "US Top 200",
-    "old_position": null,
-    "new_position": 191,
-    "jump": null,
-    "date": "2026-12-20"
-  },
-  {
-    "tier": "New entry",
-    "track": "You (feat. Lil Wayne)",
-    "artist": "Lloyd featuring Lil Wayne",
+    "track": "Go!",
+    "artist": "Common",
     "chart": "US Top 200",
     "old_position": null,
-    "new_position": 193,
+    "new_position": 156,
     "jump": null,
-    "date": "2026-12-20"
+    "date": "2026-12-21"
+  },
+  {
+    "tier": "Strong spike",
+    "track": "That Spirit Of Christmas (Remastered)",
+    "artist": "Ray Charles",
+    "chart": "US Top 200",
+    "old_position": 190,
+    "new_position": 161,
+    "jump": 29,
+    "date": "2026-12-21"
   },
   {
     "tier": "New entry",
+    "track": "Wrong Way / Interlude",
+    "artist": "CharlieTunes",
+    "chart": "US Top 200",
+    "old_position": null,
+    "new_position": 166,
+    "jump": null,
+    "date": "2026-12-21"
+  },
+  {
+    "tier": "New entry",
+    "track": "Moment",
+    "artist": "Victoria Monét",
+    "chart": "US Top 200",
+    "old_position": null,
+    "new_position": 169,
+    "jump": null,
+    "date": "2026-12-21"
+  },
+  {
+    "tier": "Emerging spike",
+    "track": "deja vu",
+    "artist": "Olivia Rodrigo",
+    "chart": "US Top 200",
+    "old_position": 188,
+    "new_position": 175,
+    "jump": 13,
+    "date": "2026-12-21"
+  },
+  {
+    "tier": "Emerging spike",
     "track": "Don't Look Back in Anger",
     "artist": "Oasis",
     "chart": "US Top 200",
-    "old_position": null,
-    "new_position": 194,
-    "jump": null,
-    "date": "2026-12-20"
+    "old_position": 194,
+    "new_position": 179,
+    "jump": 15,
+    "date": "2026-12-21"
   },
   {
     "tier": "New entry",
-    "track": "Or Nah (feat. The Weeknd, Wiz Khalifa and DJ Mustard) [Remix]",
-    "artist": "Ty Dolla $ign",
+    "track": "Little Saint Nick (Single Version)",
+    "artist": "The Beach Boys",
     "chart": "US Top 200",
     "old_position": null,
-    "new_position": 197,
+    "new_position": 198,
     "jump": null,
-    "date": "2026-12-20"
+    "date": "2026-12-21"
   },
   {
     "tier": "New entry",
-    "track": "One More Sleep",
-    "artist": "Leona Lewis",
+    "track": "Optimistic",
+    "artist": "Sounds of Blackness",
     "chart": "US Top 200",
     "old_position": null,
     "new_position": 199,
     "jump": null,
-    "date": "2026-12-20"
-  },
-  {
-    "tier": "New entry",
-    "track": "Careless Whisper",
-    "artist": "George Michael",
-    "chart": "US Top 200",
-    "old_position": null,
-    "new_position": 200,
-    "jump": null,
-    "date": "2026-12-20"
+    "date": "2026-12-21"
   }
 ]
