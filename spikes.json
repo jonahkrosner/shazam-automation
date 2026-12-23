@@ -4,319 +4,249 @@
     "track": "All Caps",
     "artist": "Madvillain",
     "chart": "US Top 200",
-    "old_position": 110,
+    "old_position": 113,
     "new_position": 2,
-    "jump": 108,
-    "date": "2026-12-22"
-  },
-  {
-    "tier": "Emerging spike",
-    "track": "40 Days & 40 Nights (feat. Mea Wilkerson)",
-    "artist": "Haiku, Zack Fox & P-Valley",
-    "chart": "US Top 200",
-    "old_position": 40,
-    "new_position": 28,
-    "jump": 12,
-    "date": "2026-12-22"
-  },
-  {
-    "tier": "Emerging spike",
-    "track": "A Great Work",
-    "artist": "Brian Courtney Wilson",
-    "chart": "US Top 200",
-    "old_position": 60,
-    "new_position": 50,
-    "jump": 10,
-    "date": "2026-12-22"
+    "jump": 111,
+    "date": "2026-12-23"
   },
   {
     "tier": "Strong spike",
-    "track": "did you miss me (her)",
-    "artist": "Abanys",
+    "track": "Wrong Way / Interlude",
+    "artist": "CharlieTunes",
     "chart": "US Top 200",
-    "old_position": 87,
-    "new_position": 59,
-    "jump": 28,
-    "date": "2026-12-22"
+    "old_position": 88,
+    "new_position": 58,
+    "jump": 30,
+    "date": "2026-12-23"
+  },
+  {
+    "tier": "Emerging spike",
+    "track": "Give up the Funk (Tear the Roof Off the Sucker)",
+    "artist": "Parliament",
+    "chart": "US Top 200",
+    "old_position": 75,
+    "new_position": 60,
+    "jump": 15,
+    "date": "2026-12-23"
   },
   {
     "tier": "Emerging spike",
     "track": "Disparate Youth",
     "artist": "Santigold",
     "chart": "US Top 200",
-    "old_position": 84,
-    "new_position": 73,
+    "old_position": 73,
+    "new_position": 62,
     "jump": 11,
-    "date": "2026-12-22"
-  },
-  {
-    "tier": "Strong spike",
-    "track": "Give up the Funk (Tear the Roof Off the Sucker)",
-    "artist": "Parliament",
-    "chart": "US Top 200",
-    "old_position": 103,
-    "new_position": 75,
-    "jump": 28,
-    "date": "2026-12-22"
+    "date": "2026-12-23"
   },
   {
     "tier": "Emerging spike",
     "track": "Dearly Beloved (feat. Jamie Foxx)",
     "artist": "Wale",
     "chart": "US Top 200",
-    "old_position": 90,
-    "new_position": 80,
-    "jump": 10,
-    "date": "2026-12-22"
-  },
-  {
-    "tier": "Major breakout",
-    "track": "Wrong Way / Interlude",
-    "artist": "CharlieTunes",
-    "chart": "US Top 200",
-    "old_position": 166,
-    "new_position": 88,
-    "jump": 78,
-    "date": "2026-12-22"
+    "old_position": 80,
+    "new_position": 68,
+    "jump": 12,
+    "date": "2026-12-23"
   },
   {
     "tier": "Emerging spike",
-    "track": "Eyes Without a Face",
-    "artist": "Billy Idol",
-    "chart": "US Top 200",
-    "old_position": 112,
-    "new_position": 94,
-    "jump": 18,
-    "date": "2026-12-22"
-  },
-  {
-    "tier": "Major breakout",
     "track": "Go!",
     "artist": "Common",
     "chart": "US Top 200",
-    "old_position": 156,
-    "new_position": 115,
-    "jump": 41,
-    "date": "2026-12-22"
-  },
-  {
-    "tier": "Strong spike",
-    "track": "Hallelujah",
-    "artist": "Pentatonix",
-    "chart": "US Top 200",
-    "old_position": 148,
-    "new_position": 127,
-    "jump": 21,
-    "date": "2026-12-22"
+    "old_position": 115,
+    "new_position": 98,
+    "jump": 17,
+    "date": "2026-12-23"
   },
   {
     "tier": "Major breakout",
+    "track": "German Flow",
+    "artist": "biz",
+    "chart": "US Top 200",
+    "old_position": 198,
+    "new_position": 108,
+    "jump": 90,
+    "date": "2026-12-23"
+  },
+  {
+    "tier": "Emerging spike",
     "track": "Moment",
     "artist": "Victoria Monét",
     "chart": "US Top 200",
-    "old_position": 169,
-    "new_position": 128,
-    "jump": 41,
-    "date": "2026-12-22"
+    "old_position": 128,
+    "new_position": 114,
+    "jump": 14,
+    "date": "2026-12-23"
+  },
+  {
+    "tier": "Major breakout",
+    "track": "Wonderful Christmastime (Full Length Version)",
+    "artist": "Paul McCartney",
+    "chart": "US Top 200",
+    "old_position": 190,
+    "new_position": 115,
+    "jump": 75,
+    "date": "2026-12-23"
   },
   {
     "tier": "Emerging spike",
     "track": "White Christmas",
     "artist": "The Drifters",
     "chart": "US Top 200",
-    "old_position": 142,
-    "new_position": 129,
-    "jump": 13,
-    "date": "2026-12-22"
+    "old_position": 129,
+    "new_position": 117,
+    "jump": 12,
+    "date": "2026-12-23"
   },
   {
     "tier": "Emerging spike",
     "track": "Hemorrhage (In My Hands)",
     "artist": "Fuel",
     "chart": "US Top 200",
-    "old_position": 141,
-    "new_position": 131,
-    "jump": 10,
-    "date": "2026-12-22"
+    "old_position": 131,
+    "new_position": 120,
+    "jump": 11,
+    "date": "2026-12-23"
+  },
+  {
+    "tier": "Strong spike",
+    "track": "That Spirit Of Christmas (Remastered)",
+    "artist": "Ray Charles",
+    "chart": "US Top 200",
+    "old_position": 150,
+    "new_position": 123,
+    "jump": 27,
+    "date": "2026-12-23"
   },
   {
     "tier": "Emerging spike",
-    "track": "Christmas (Baby Please Come Home)",
-    "artist": "Mariah Carey",
+    "track": "Santa's Coming For Us",
+    "artist": "Sia",
     "chart": "US Top 200",
-    "old_position": 157,
-    "new_position": 147,
+    "old_position": 139,
+    "new_position": 127,
+    "jump": 12,
+    "date": "2026-12-23"
+  },
+  {
+    "tier": "New entry",
+    "track": "Me & U",
+    "artist": "Cassie",
+    "chart": "US Top 200",
+    "old_position": null,
+    "new_position": 128,
+    "jump": null,
+    "date": "2026-12-23"
+  },
+  {
+    "tier": "Emerging spike",
+    "track": "All Alone on Christmas",
+    "artist": "Darlene Love",
+    "chart": "US Top 200",
+    "old_position": 140,
+    "new_position": 130,
     "jump": 10,
-    "date": "2026-12-22"
+    "date": "2026-12-23"
   },
   {
     "tier": "Emerging spike",
     "track": "White Christmas (feat. Clyde McPhatter & Bill Pinkney)",
     "artist": "The Drifters",
     "chart": "US Top 200",
-    "old_position": 160,
-    "new_position": 148,
-    "jump": 12,
-    "date": "2026-12-22"
-  },
-  {
-    "tier": "Emerging spike",
-    "track": "That Spirit Of Christmas (Remastered)",
-    "artist": "Ray Charles",
-    "chart": "US Top 200",
-    "old_position": 161,
-    "new_position": 150,
-    "jump": 11,
-    "date": "2026-12-22"
+    "old_position": 148,
+    "new_position": 132,
+    "jump": 16,
+    "date": "2026-12-23"
   },
   {
     "tier": "Strong spike",
     "track": "Optimistic",
     "artist": "Sounds of Blackness",
     "chart": "US Top 200",
-    "old_position": 199,
-    "new_position": 160,
-    "jump": 39,
-    "date": "2026-12-22"
+    "old_position": 160,
+    "new_position": 139,
+    "jump": 21,
+    "date": "2026-12-23"
   },
   {
-    "tier": "Emerging spike",
-    "track": "Don't Look Back in Anger",
-    "artist": "Oasis",
+    "tier": "Strong spike",
+    "track": "Zai On Da Other Line",
+    "artist": "YTB Fatt",
     "chart": "US Top 200",
-    "old_position": 179,
-    "new_position": 166,
-    "jump": 13,
-    "date": "2026-12-22"
+    "old_position": 180,
+    "new_position": 141,
+    "jump": 39,
+    "date": "2026-12-23"
   },
   {
     "tier": "Emerging spike",
     "track": "Santa Claus Is Comin' to Town (Live at C.W. Post College, Greenvale, NY - December 1975)",
     "artist": "Bruce Springsteen",
     "chart": "US Top 200",
-    "old_position": 181,
-    "new_position": 170,
-    "jump": 11,
-    "date": "2026-12-22"
+    "old_position": 170,
+    "new_position": 155,
+    "jump": 15,
+    "date": "2026-12-23"
   },
   {
-    "tier": "Emerging spike",
-    "track": "One More Sleep",
-    "artist": "Leona Lewis",
+    "tier": "New entry",
+    "track": "Light of Christmas (feat. Owl City)",
+    "artist": "TobyMac",
     "chart": "US Top 200",
-    "old_position": 190,
+    "old_position": null,
     "new_position": 177,
-    "jump": 13,
-    "date": "2026-12-22"
-  },
-  {
-    "tier": "New entry",
-    "track": "Just a Dream",
-    "artist": "Nelly",
-    "chart": "US Top 200",
-    "old_position": null,
-    "new_position": 179,
     "jump": null,
-    "date": "2026-12-22"
-  },
-  {
-    "tier": "New entry",
-    "track": "Zai On Da Other Line",
-    "artist": "YTB Fatt",
-    "chart": "US Top 200",
-    "old_position": null,
-    "new_position": 180,
-    "jump": null,
-    "date": "2026-12-22"
+    "date": "2026-12-23"
   },
   {
     "tier": "Emerging spike",
-    "track": "Or Nah (feat. The Weeknd, Wiz Khalifa and DJ Mustard) [Remix]",
-    "artist": "Ty Dolla $ign",
+    "track": "Little Saint Nick (Single Version)",
+    "artist": "The Beach Boys",
     "chart": "US Top 200",
-    "old_position": 196,
-    "new_position": 186,
-    "jump": 10,
-    "date": "2026-12-22"
+    "old_position": 193,
+    "new_position": 180,
+    "jump": 13,
+    "date": "2026-12-23"
   },
   {
     "tier": "New entry",
-    "track": "Wonderful Christmastime (Full Length Version)",
-    "artist": "Paul McCartney",
+    "track": "Fairytale of New York (feat. Kirsty MacColl)",
+    "artist": "The Pogues",
     "chart": "US Top 200",
     "old_position": null,
-    "new_position": 190,
+    "new_position": 182,
     "jump": null,
-    "date": "2026-12-22"
+    "date": "2026-12-23"
   },
   {
     "tier": "New entry",
-    "track": "All I Need Is Somebody (Explicit)",
-    "artist": "French Montana, Max B & Jamie Foxx",
+    "track": "It's Beginning to Look Like Christmas",
+    "artist": "Johnny Mathis",
+    "chart": "US Top 200",
+    "old_position": null,
+    "new_position": 187,
+    "jump": null,
+    "date": "2026-12-23"
+  },
+  {
+    "tier": "New entry",
+    "track": "Believe",
+    "artist": "Josh Groban",
+    "chart": "US Top 200",
+    "old_position": null,
+    "new_position": 193,
+    "jump": null,
+    "date": "2026-12-23"
+  },
+  {
+    "tier": "New entry",
+    "track": "Good Luck, Babe!",
+    "artist": "Chappell Roan",
     "chart": "US Top 200",
     "old_position": null,
     "new_position": 194,
     "jump": null,
-    "date": "2026-12-22"
-  },
-  {
-    "tier": "New entry",
-    "track": "German Flow",
-    "artist": "biz",
-    "chart": "US Top 200",
-    "old_position": null,
-    "new_position": 198,
-    "jump": null,
-    "date": "2026-12-22"
-  },
-  {
-    "tier": "Discovery mover",
-    "track": "Farhad-Ze yade man nemiravad",
-    "artist": "Hoomankhoshnoodi",
-    "chart": "US Discovery",
-    "old_position": 6,
-    "new_position": 3,
-    "jump": 3,
-    "date": "2026-12-22"
-  },
-  {
-    "tier": "New entry",
-    "track": "40 Days & 40 Nights (feat. Mea Wilkerson)",
-    "artist": "Haiku, Zack Fox & P-Valley",
-    "chart": "US Discovery",
-    "old_position": null,
-    "new_position": 4,
-    "jump": null,
-    "date": "2026-12-22"
-  },
-  {
-    "tier": "New entry",
-    "track": "did you miss me (her)",
-    "artist": "Abanys",
-    "chart": "US Discovery",
-    "old_position": null,
-    "new_position": 7,
-    "jump": null,
-    "date": "2026-12-22"
-  },
-  {
-    "tier": "New entry",
-    "track": "shots for you",
-    "artist": "Bc Tray",
-    "chart": "US Discovery",
-    "old_position": null,
-    "new_position": 9,
-    "jump": null,
-    "date": "2026-12-22"
-  },
-  {
-    "tier": "New entry",
-    "track": "ATRAVESAO",
-    "artist": "Rey Quinto & Peso Pluma",
-    "chart": "US Discovery",
-    "old_position": null,
-    "new_position": 10,
-    "jump": null,
-    "date": "2026-12-22"
+    "date": "2026-12-23"
   }
 ]
