@@ -1,472 +1,572 @@
 [
   {
-    "tier": "Emerging spike",
-    "track": "Ready to Win",
-    "artist": "Tokyo Police Club",
-    "chart": "US Top 200",
-    "old_position": 39,
-    "new_position": 26,
-    "jump": 13,
-    "date": "2026-12-29"
-  },
-  {
-    "tier": "Emerging spike",
-    "track": "vintage vuitton",
-    "artist": "earfzilla",
-    "chart": "US Top 200",
-    "old_position": 47,
-    "new_position": 34,
-    "jump": 13,
-    "date": "2026-12-29"
-  },
-  {
     "tier": "Strong spike",
+    "track": "Loser",
+    "artist": "Tame Impala",
+    "chart": "US Top 200",
+    "old_position": 40,
+    "new_position": 15,
+    "jump": 25,
+    "date": "2026-12-30"
+  },
+  {
+    "tier": "Emerging spike",
     "track": "I miss you, I’m sorry",
     "artist": "Gracie Abrams",
     "chart": "US Top 200",
-    "old_position": 75,
-    "new_position": 47,
-    "jump": 28,
-    "date": "2026-12-29"
+    "old_position": 47,
+    "new_position": 30,
+    "jump": 17,
+    "date": "2026-12-30"
   },
   {
     "tier": "Emerging spike",
-    "track": "SIETE",
-    "artist": "Clave Especial",
+    "track": "Choosin' Texas",
+    "artist": "Ella Langley",
     "chart": "US Top 200",
-    "old_position": 77,
-    "new_position": 59,
-    "jump": 18,
-    "date": "2026-12-29"
-  },
-  {
-    "tier": "Emerging spike",
-    "track": "Él Me Mintió",
-    "artist": "Diana Reyes",
-    "chart": "US Top 200",
-    "old_position": 78,
-    "new_position": 65,
-    "jump": 13,
-    "date": "2026-12-29"
-  },
-  {
-    "tier": "New entry",
-    "track": "Every Christmas -FrankOcean Unreleased",
-    "artist": "Gotenba",
-    "chart": "US Top 200",
-    "old_position": null,
-    "new_position": 69,
-    "jump": null,
-    "date": "2026-12-29"
-  },
-  {
-    "tier": "Emerging spike",
-    "track": "INSTA FAMOSA \"La Bonita & La Placosa\"",
-    "artist": "Neton Vega & Michelle Gomez",
-    "chart": "US Top 200",
-    "old_position": 96,
-    "new_position": 80,
-    "jump": 16,
-    "date": "2026-12-29"
+    "old_position": 42,
+    "new_position": 31,
+    "jump": 11,
+    "date": "2026-12-30"
   },
   {
     "tier": "Strong spike",
+    "track": "Every Christmas -FrankOcean Unreleased",
+    "artist": "Gotenba",
+    "chart": "US Top 200",
+    "old_position": 69,
+    "new_position": 39,
+    "jump": 30,
+    "date": "2026-12-30"
+  },
+  {
+    "tier": "Emerging spike",
+    "track": "Music All Over Her Body",
+    "artist": "Finn Askew",
+    "chart": "US Top 200",
+    "old_position": 53,
+    "new_position": 41,
+    "jump": 12,
+    "date": "2026-12-30"
+  },
+  {
+    "tier": "Emerging spike",
+    "track": "Don't Speak",
+    "artist": "No Doubt",
+    "chart": "US Top 200",
+    "old_position": 54,
+    "new_position": 43,
+    "jump": 11,
+    "date": "2026-12-30"
+  },
+  {
+    "tier": "Emerging spike",
+    "track": "Coming Up Roses",
+    "artist": "Harry Styles",
+    "chart": "US Top 200",
+    "old_position": 60,
+    "new_position": 50,
+    "jump": 10,
+    "date": "2026-12-30"
+  },
+  {
+    "tier": "Emerging spike",
+    "track": "Housewife",
+    "artist": "Tate McRae",
+    "chart": "US Top 200",
+    "old_position": 71,
+    "new_position": 61,
+    "jump": 10,
+    "date": "2026-12-30"
+  },
+  {
+    "tier": "Emerging spike",
+    "track": "I Feel Love",
+    "artist": "Donna Summer",
+    "chart": "US Top 200",
+    "old_position": 86,
+    "new_position": 68,
+    "jump": 18,
+    "date": "2026-12-30"
+  },
+  {
+    "tier": "Emerging spike",
     "track": "Way Up There",
     "artist": "Sevyn Streeter & P-Valley",
     "chart": "US Top 200",
-    "old_position": 110,
-    "new_position": 84,
-    "jump": 26,
-    "date": "2026-12-29"
+    "old_position": 84,
+    "new_position": 69,
+    "jump": 15,
+    "date": "2026-12-30"
   },
   {
     "tier": "Emerging spike",
     "track": "So Easy (To Fall In Love)",
     "artist": "Olivia Dean",
     "chart": "US Top 200",
-    "old_position": 101,
-    "new_position": 85,
-    "jump": 16,
-    "date": "2026-12-29"
-  },
-  {
-    "tier": "Strong spike",
-    "track": "I Feel Love",
-    "artist": "Donna Summer",
-    "chart": "US Top 200",
-    "old_position": 115,
-    "new_position": 86,
-    "jump": 29,
-    "date": "2026-12-29"
+    "old_position": 85,
+    "new_position": 70,
+    "jump": 15,
+    "date": "2026-12-30"
   },
   {
     "tier": "Emerging spike",
     "track": "Man I Need",
     "artist": "Olivia Dean",
     "chart": "US Top 200",
-    "old_position": 97,
-    "new_position": 87,
-    "jump": 10,
-    "date": "2026-12-29"
+    "old_position": 87,
+    "new_position": 75,
+    "jump": 12,
+    "date": "2026-12-30"
   },
   {
     "tier": "Emerging spike",
+    "track": "Self Aware",
+    "artist": "Temper City",
+    "chart": "US Top 200",
+    "old_position": 88,
+    "new_position": 78,
+    "jump": 10,
+    "date": "2026-12-30"
+  },
+  {
+    "tier": "Emerging spike",
+    "track": "Cowboys and Angels (2010 Remastered Version)",
+    "artist": "George Michael",
+    "chart": "US Top 200",
+    "old_position": 91,
+    "new_position": 80,
+    "jump": 11,
+    "date": "2026-12-30"
+  },
+  {
+    "tier": "Strong spike",
     "track": "My Old Ways",
     "artist": "Tame Impala",
     "chart": "US Top 200",
-    "old_position": 121,
+    "old_position": 103,
+    "new_position": 83,
+    "jump": 20,
+    "date": "2026-12-30"
+  },
+  {
+    "tier": "Emerging spike",
+    "track": "My Only Vice",
+    "artist": "Justice & The Weeknd",
+    "chart": "US Top 200",
+    "old_position": 98,
+    "new_position": 85,
+    "jump": 13,
+    "date": "2026-12-30"
+  },
+  {
+    "tier": "Emerging spike",
+    "track": "Mr. Brightside",
+    "artist": "The Killers",
+    "chart": "US Top 200",
+    "old_position": 112,
+    "new_position": 93,
+    "jump": 19,
+    "date": "2026-12-30"
+  },
+  {
+    "tier": "Emerging spike",
+    "track": "Freakin’ Out",
+    "artist": "Dexter and The Moonrocks",
+    "chart": "US Top 200",
+    "old_position": 107,
+    "new_position": 94,
+    "jump": 13,
+    "date": "2026-12-30"
+  },
+  {
+    "tier": "Emerging spike",
+    "track": "expectations",
+    "artist": "Olivia Rodrigo",
+    "chart": "US Top 200",
+    "old_position": 114,
+    "new_position": 95,
+    "jump": 19,
+    "date": "2026-12-30"
+  },
+  {
+    "tier": "Emerging spike",
+    "track": "Dance With Me",
+    "artist": "Bruno Mars",
+    "chart": "US Top 200",
+    "old_position": 108,
+    "new_position": 96,
+    "jump": 12,
+    "date": "2026-12-30"
+  },
+  {
+    "tier": "Major breakout",
+    "track": "Thumpin",
+    "artist": "BigKeiona",
+    "chart": "US Top 200",
+    "old_position": 143,
+    "new_position": 102,
+    "jump": 41,
+    "date": "2026-12-30"
+  },
+  {
+    "tier": "Major breakout",
+    "track": "Te Estoy Correteando",
+    "artist": "LATIN MAFIA & Fred again..",
+    "chart": "US Top 200",
+    "old_position": 147,
     "new_position": 103,
-    "jump": 18,
-    "date": "2026-12-29"
+    "jump": 44,
+    "date": "2026-12-30"
+  },
+  {
+    "tier": "Strong spike",
+    "track": "family and friends",
+    "artist": "Oklou",
+    "chart": "US Top 200",
+    "old_position": 144,
+    "new_position": 106,
+    "jump": 38,
+    "date": "2026-12-30"
+  },
+  {
+    "tier": "Emerging spike",
+    "track": "Go Easy (from GTAVI: The Album)",
+    "artist": "Dua Lipa",
+    "chart": "US Top 200",
+    "old_position": 121,
+    "new_position": 111,
+    "jump": 10,
+    "date": "2026-12-30"
+  },
+  {
+    "tier": "Emerging spike",
+    "track": "Summer anthem (feat. Babyblink, 6kFly)",
+    "artist": "Sk4n0",
+    "chart": "US Top 200",
+    "old_position": 131,
+    "new_position": 112,
+    "jump": 19,
+    "date": "2026-12-30"
+  },
+  {
+    "tier": "Emerging spike",
+    "track": "Patient Zero",
+    "artist": "Taylor Swift",
+    "chart": "US Top 200",
+    "old_position": 124,
+    "new_position": 113,
+    "jump": 11,
+    "date": "2026-12-30"
   },
   {
     "tier": "Emerging spike",
     "track": "Great Expectation",
     "artist": "SIENNA SPIRO",
     "chart": "US Top 200",
-    "old_position": 139,
-    "new_position": 127,
-    "jump": 12,
-    "date": "2026-12-29"
-  },
-  {
-    "tier": "Emerging spike",
-    "track": "Do I Wanna Know?",
-    "artist": "Arctic Monkeys",
-    "chart": "US Top 200",
-    "old_position": 146,
-    "new_position": 128,
-    "jump": 18,
-    "date": "2026-12-29"
+    "old_position": 127,
+    "new_position": 116,
+    "jump": 11,
+    "date": "2026-12-30"
   },
   {
     "tier": "Emerging spike",
     "track": "hate that i made you love me",
     "artist": "Ariana Grande",
     "chart": "US Top 200",
-    "old_position": 141,
-    "new_position": 130,
-    "jump": 11,
-    "date": "2026-12-29"
-  },
-  {
-    "tier": "Strong spike",
-    "track": "Summer anthem (feat. Babyblink, 6kFly)",
-    "artist": "Sk4n0",
-    "chart": "US Top 200",
-    "old_position": 165,
-    "new_position": 131,
-    "jump": 34,
-    "date": "2026-12-29"
-  },
-  {
-    "tier": "Emerging spike",
-    "track": "Just Give Me a Reason (feat. Nate Ruess)",
-    "artist": "P!nk",
-    "chart": "US Top 200",
-    "old_position": 144,
-    "new_position": 132,
-    "jump": 12,
-    "date": "2026-12-29"
-  },
-  {
-    "tier": "Emerging spike",
-    "track": "Mr. Know It All",
-    "artist": "Teddy Swims",
-    "chart": "US Top 200",
-    "old_position": 151,
-    "new_position": 139,
-    "jump": 12,
-    "date": "2026-12-29"
-  },
-  {
-    "tier": "Emerging spike",
-    "track": "A Couple Minutes",
-    "artist": "Olivia Dean",
-    "chart": "US Top 200",
-    "old_position": 157,
-    "new_position": 140,
-    "jump": 17,
-    "date": "2026-12-29"
-  },
-  {
-    "tier": "New entry",
-    "track": "Thumpin",
-    "artist": "BigKeiona",
-    "chart": "US Top 200",
-    "old_position": null,
-    "new_position": 143,
-    "jump": null,
-    "date": "2026-12-29"
-  },
-  {
-    "tier": "New entry",
-    "track": "family and friends",
-    "artist": "Oklou",
-    "chart": "US Top 200",
-    "old_position": null,
-    "new_position": 144,
-    "jump": null,
-    "date": "2026-12-29"
-  },
-  {
-    "tier": "Emerging spike",
-    "track": "Es de Tejas",
-    "artist": "Fuerza Regida",
-    "chart": "US Top 200",
-    "old_position": 158,
-    "new_position": 145,
+    "old_position": 130,
+    "new_position": 117,
     "jump": 13,
-    "date": "2026-12-29"
+    "date": "2026-12-30"
+  },
+  {
+    "tier": "Emerging spike",
+    "track": "The Reason",
+    "artist": "Hoobastank",
+    "chart": "US Top 200",
+    "old_position": 133,
+    "new_position": 121,
+    "jump": 12,
+    "date": "2026-12-30"
   },
   {
     "tier": "New entry",
-    "track": "Blue Tint",
-    "artist": "Drake",
+    "track": "Bulletproof",
+    "artist": "La Roux",
     "chart": "US Top 200",
     "old_position": null,
-    "new_position": 154,
+    "new_position": 123,
     "jump": null,
-    "date": "2026-12-29"
+    "date": "2026-12-30"
   },
   {
-    "tier": "Strong spike",
+    "tier": "Emerging spike",
     "track": "EL FEO",
     "artist": "Los Chavalitos & Los Farmerz",
     "chart": "US Top 200",
-    "old_position": 177,
-    "new_position": 155,
-    "jump": 22,
-    "date": "2026-12-29"
+    "old_position": 155,
+    "new_position": 137,
+    "jump": 18,
+    "date": "2026-12-30"
   },
   {
-    "tier": "Strong spike",
+    "tier": "Emerging spike",
     "track": "back to friends",
     "artist": "sombr",
     "chart": "US Top 200",
-    "old_position": 188,
-    "new_position": 157,
-    "jump": 31,
-    "date": "2026-12-29"
+    "old_position": 157,
+    "new_position": 142,
+    "jump": 15,
+    "date": "2026-12-30"
   },
   {
-    "tier": "Emerging spike",
-    "track": "Drive",
-    "artist": "The Cars",
+    "tier": "Major breakout",
+    "track": "IMPULSIVE",
+    "artist": "Thekidszn",
     "chart": "US Top 200",
-    "old_position": 180,
-    "new_position": 169,
-    "jump": 11,
-    "date": "2026-12-29"
+    "old_position": 188,
+    "new_position": 144,
+    "jump": 44,
+    "date": "2026-12-30"
   },
   {
-    "tier": "Emerging spike",
+    "tier": "New entry",
+    "track": "oh yeah?",
+    "artist": "Steve Lacy",
+    "chart": "US Top 200",
+    "old_position": null,
+    "new_position": 146,
+    "jump": null,
+    "date": "2026-12-30"
+  },
+  {
+    "tier": "Strong spike",
     "track": "Forget",
     "artist": "Pogo",
     "chart": "US Top 200",
-    "old_position": 181,
-    "new_position": 170,
+    "old_position": 170,
+    "new_position": 147,
+    "jump": 23,
+    "date": "2026-12-30"
+  },
+  {
+    "tier": "Emerging spike",
+    "track": "Folded",
+    "artist": "Kehlani",
+    "chart": "US Top 200",
+    "old_position": 163,
+    "new_position": 148,
+    "jump": 15,
+    "date": "2026-12-30"
+  },
+  {
+    "tier": "Emerging spike",
+    "track": "Animal",
+    "artist": "KATSEYE",
+    "chart": "US Top 200",
+    "old_position": 160,
+    "new_position": 149,
     "jump": 11,
-    "date": "2026-12-29"
+    "date": "2026-12-30"
+  },
+  {
+    "tier": "Major breakout",
+    "track": "Close But Not Quite (feat. Sampha)",
+    "artist": "Everything Is Recorded",
+    "chart": "US Top 200",
+    "old_position": 200,
+    "new_position": 155,
+    "jump": 45,
+    "date": "2026-12-30"
+  },
+  {
+    "tier": "Strong spike",
+    "track": "spotlight girl",
+    "artist": "Lil Mabu",
+    "chart": "US Top 200",
+    "old_position": 184,
+    "new_position": 156,
+    "jump": 28,
+    "date": "2026-12-30"
   },
   {
     "tier": "Emerging spike",
     "track": "Don't Stop Believin'",
     "artist": "Journey",
     "chart": "US Top 200",
-    "old_position": 189,
-    "new_position": 173,
+    "old_position": 173,
+    "new_position": 157,
     "jump": 16,
-    "date": "2026-12-29"
+    "date": "2026-12-30"
   },
   {
-    "tier": "New entry",
-    "track": "Un-thinkable (I'm Ready)",
-    "artist": "Alicia Keys",
+    "tier": "Emerging spike",
+    "track": "Drive",
+    "artist": "The Cars",
     "chart": "US Top 200",
-    "old_position": null,
-    "new_position": 180,
-    "jump": null,
-    "date": "2026-12-29"
+    "old_position": 169,
+    "new_position": 159,
+    "jump": 10,
+    "date": "2026-12-30"
   },
   {
-    "tier": "New entry",
-    "track": "Backyardigans",
-    "artist": "Tay Money",
-    "chart": "US Top 200",
-    "old_position": null,
-    "new_position": 181,
-    "jump": null,
-    "date": "2026-12-29"
-  },
-  {
-    "tier": "New entry",
-    "track": "spotlight girl",
-    "artist": "Lil Mabu",
-    "chart": "US Top 200",
-    "old_position": null,
-    "new_position": 184,
-    "jump": null,
-    "date": "2026-12-29"
-  },
-  {
-    "tier": "New entry",
+    "tier": "Strong spike",
     "track": "Glory of Love (Theme from \"the Karate Kid, Pt. II\")",
     "artist": "Peter Cetera",
     "chart": "US Top 200",
-    "old_position": null,
-    "new_position": 186,
-    "jump": null,
-    "date": "2026-12-29"
+    "old_position": 186,
+    "new_position": 160,
+    "jump": 26,
+    "date": "2026-12-30"
+  },
+  {
+    "tier": "Emerging spike",
+    "track": "Backyardigans",
+    "artist": "Tay Money",
+    "chart": "US Top 200",
+    "old_position": 181,
+    "new_position": 162,
+    "jump": 19,
+    "date": "2026-12-30"
+  },
+  {
+    "tier": "Strong spike",
+    "track": "Cry About It",
+    "artist": "Keysoul",
+    "chart": "US Top 200",
+    "old_position": 199,
+    "new_position": 164,
+    "jump": 35,
+    "date": "2026-12-30"
+  },
+  {
+    "tier": "Strong spike",
+    "track": "Sign of the Times",
+    "artist": "Harry Styles",
+    "chart": "US Top 200",
+    "old_position": 195,
+    "new_position": 165,
+    "jump": 30,
+    "date": "2026-12-30"
+  },
+  {
+    "tier": "Strong spike",
+    "track": "SLICK",
+    "artist": "Victony",
+    "chart": "US Top 200",
+    "old_position": 189,
+    "new_position": 167,
+    "jump": 22,
+    "date": "2026-12-30"
   },
   {
     "tier": "New entry",
-    "track": "SLICK",
-    "artist": "Victony",
+    "track": "Tightrope",
+    "artist": "Electric Light Orchestra",
+    "chart": "US Top 200",
+    "old_position": null,
+    "new_position": 170,
+    "jump": null,
+    "date": "2026-12-30"
+  },
+  {
+    "tier": "Emerging spike",
+    "track": "Run Away with Me",
+    "artist": "Carly Rae Jepsen",
+    "chart": "US Top 200",
+    "old_position": 187,
+    "new_position": 173,
+    "jump": 14,
+    "date": "2026-12-30"
+  },
+  {
+    "tier": "New entry",
+    "track": "Careless Whisper",
+    "artist": "George Michael",
+    "chart": "US Top 200",
+    "old_position": null,
+    "new_position": 175,
+    "jump": null,
+    "date": "2026-12-30"
+  },
+  {
+    "tier": "Emerging spike",
+    "track": "Take On Me (2015 Remastered Version)",
+    "artist": "a-ha",
+    "chart": "US Top 200",
+    "old_position": 194,
+    "new_position": 178,
+    "jump": 16,
+    "date": "2026-12-30"
+  },
+  {
+    "tier": "Emerging spike",
+    "track": "Easy Lover",
+    "artist": "Philip Bailey & Phil Collins",
+    "chart": "US Top 200",
+    "old_position": 196,
+    "new_position": 179,
+    "jump": 17,
+    "date": "2026-12-30"
+  },
+  {
+    "tier": "New entry",
+    "track": "Livin' On a Prayer",
+    "artist": "Bon Jovi",
     "chart": "US Top 200",
     "old_position": null,
     "new_position": 189,
     "jump": null,
-    "date": "2026-12-29"
+    "date": "2026-12-30"
   },
   {
     "tier": "New entry",
-    "track": "Take On Me (2015 Remastered Version)",
-    "artist": "a-ha",
+    "track": "Janice STFU",
+    "artist": "Drake",
     "chart": "US Top 200",
     "old_position": null,
-    "new_position": 194,
+    "new_position": 190,
     "jump": null,
-    "date": "2026-12-29"
+    "date": "2026-12-30"
   },
   {
     "tier": "New entry",
-    "track": "Sign of the Times",
-    "artist": "Harry Styles",
+    "track": "Movin' To The Sun",
+    "artist": "HUGEL, Imael Angel & Ultra Naté",
     "chart": "US Top 200",
     "old_position": null,
-    "new_position": 195,
+    "new_position": 192,
     "jump": null,
-    "date": "2026-12-29"
+    "date": "2026-12-30"
   },
   {
     "tier": "New entry",
-    "track": "Easy Lover",
-    "artist": "Philip Bailey & Phil Collins",
+    "track": "Something To Lose",
+    "artist": "STELLA LEFTY & Vincent Mason",
     "chart": "US Top 200",
     "old_position": null,
-    "new_position": 196,
+    "new_position": 197,
     "jump": null,
-    "date": "2026-12-29"
+    "date": "2026-12-30"
   },
   {
     "tier": "New entry",
-    "track": "Cry About It",
-    "artist": "Keysoul",
+    "track": "Recházame",
+    "artist": "Prince Royce",
     "chart": "US Top 200",
     "old_position": null,
-    "new_position": 199,
+    "new_position": 198,
     "jump": null,
-    "date": "2026-12-29"
+    "date": "2026-12-30"
   },
   {
     "tier": "New entry",
-    "track": "Close But Not Quite (feat. Sampha)",
-    "artist": "Everything Is Recorded",
+    "track": "Time",
+    "artist": "Pink Floyd",
     "chart": "US Top 200",
     "old_position": null,
     "new_position": 200,
     "jump": null,
-    "date": "2026-12-29"
-  },
-  {
-    "tier": "New entry",
-    "track": "German Flow",
-    "artist": "biz",
-    "chart": "US Discovery",
-    "old_position": null,
-    "new_position": 1,
-    "jump": null,
-    "date": "2026-12-29"
-  },
-  {
-    "tier": "New entry",
-    "track": "Geeked",
-    "artist": "West Coast 4 Life",
-    "chart": "US Discovery",
-    "old_position": null,
-    "new_position": 2,
-    "jump": null,
-    "date": "2026-12-29"
-  },
-  {
-    "tier": "Discovery mover",
-    "track": "Music All Over Her Body",
-    "artist": "Finn Askew",
-    "chart": "US Discovery",
-    "old_position": 6,
-    "new_position": 3,
-    "jump": 3,
-    "date": "2026-12-29"
-  },
-  {
-    "tier": "New entry",
-    "track": "Нас укроет ночь",
-    "artist": "MACAN & Kiliana",
-    "chart": "US Discovery",
-    "old_position": null,
-    "new_position": 4,
-    "jump": null,
-    "date": "2026-12-29"
-  },
-  {
-    "tier": "New entry",
-    "track": "INSTA FAMOSA La Bonita & La Placosa\"\"",
-    "artist": "Neton Vega & Michelle Gomez",
-    "chart": "US Discovery",
-    "old_position": null,
-    "new_position": 6,
-    "jump": null,
-    "date": "2026-12-29"
-  },
-  {
-    "tier": "New entry",
-    "track": "Wrong Way / Interlude",
-    "artist": "CharlieTunes",
-    "chart": "US Discovery",
-    "old_position": null,
-    "new_position": 7,
-    "jump": null,
-    "date": "2026-12-29"
-  },
-  {
-    "tier": "New entry",
-    "track": "Watti Don Remix",
-    "artist": "prod.joshyy",
-    "chart": "US Discovery",
-    "old_position": null,
-    "new_position": 8,
-    "jump": null,
-    "date": "2026-12-29"
-  },
-  {
-    "tier": "New entry",
-    "track": "IMITADORA FUNK (Slowed)",
-    "artist": "Wither & zhyar",
-    "chart": "US Discovery",
-    "old_position": null,
-    "new_position": 9,
-    "jump": null,
-    "date": "2026-12-29"
-  },
-  {
-    "tier": "New entry",
-    "track": "Way Up There",
-    "artist": "Sevyn Streeter & P-Valley",
-    "chart": "US Discovery",
-    "old_position": null,
-    "new_position": 10,
-    "jump": null,
-    "date": "2026-12-29"
+    "date": "2026-12-30"
   }
 ]
